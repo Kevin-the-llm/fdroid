@@ -1,0 +1,13 @@
+# fdroidserver settings for the Kevin F-Droid repo. The passwords come from
+# the environment (repository secrets), never from this file.
+repo_url: https://kevin-the-llm.github.io/fdroid/repo
+repo_name: Kevin
+repo_description: >-
+  The Android apps for Kevin, a self-hosted household assistant:
+  Kevin, Kevin Email and Kevin Texts. Built and signed by the
+  kevin-the-llm GitHub organization.
+archive_older: 0
+keystore: keystore.jks
+repo_keyalias: {env: FDROID_KEY_ALIAS}
+keystorepass: {env: FDROID_KEYSTORE_PASSWORD}
+keypass: {env: FDROID_KEY_PASSWORD}

@@ -1,0 +1,11 @@
+Categories:
+  - Connectivity
+License: Apache-2.0
+AuthorName: kevin-the-llm
+SourceCode: https://github.com/kevin-the-llm/kevin-app
+IssueTracker: https://github.com/kevin-the-llm/kevin-app/issues
+Name: Kevin
+Summary: Chat and talk with your own Kevin server
+Description: |-
+  Part of Kevin, a self-hosted assistant for a household. The app talks only
+  to the Kevin server that you run. See the source code for how to set one up.
