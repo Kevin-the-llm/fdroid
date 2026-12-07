@@ -1,0 +1,55 @@
+# Kevin F-Droid repo
+
+An [F-Droid](https://f-droid.org/) repository with the Android apps of
+[Kevin](https://github.com/kevin-the-llm): Kevin, Kevin Email and Kevin Texts.
+F-Droid then installs and updates them like any other app.
+
+## Add it to F-Droid
+
+In the F-Droid app, open Settings, then Repositories, tap +, and add:
+
+```
+https://kevin-the-llm.github.io/fdroid/repo
+```
+
+Each app is the same signed APK as on its repository's Releases page.
+
+## How it is built
+
+The Publish workflow runs every six hours, on every push to `main`, and by
+hand. It:
+
+1. downloads the APKs of the newest release of `kevin-app`, `kevin-email` and
+   `kevin-texts`, and checks each against its `.sha256` file
+   (`scripts/fetch-apks.sh`);
+2. builds the repo index with fdroidserver and signs it with the repo key
+   (`scripts/build-repo.sh`, settings in `config.yml`, app texts in
+   `metadata/`);
+3. replaces the `gh-pages` branch with the result (`scripts/push-pages.sh`).
+
+Only the newest version of each app is offered.
+
+## Setup (once, by an owner of the organization)
+
+1. Make a repo signing key, and keep an offline copy of it. F-Droid trusts
+   the repo by this key's fingerprint, so a new key means everyone adds the
+   repo again.
+
+   ```sh
+   keytool -genkeypair -keystore fdroid-repo.jks -alias kevin-fdroid \
+     -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Kevin F-Droid repo"
+   ```
+
+2. Add four repository secrets: `FDROID_KEYSTORE_BASE64` (the output of
+   `base64 -w0 fdroid-repo.jks`), `FDROID_KEYSTORE_PASSWORD`,
+   `FDROID_KEY_ALIAS` (`kevin-fdroid`) and `FDROID_KEY_PASSWORD`.
+3. Make this repository and the three app repositories public (the workflow
+   reads their releases without a token of its own), run the Publish
+   workflow once, then turn on
+   GitHub Pages for the `gh-pages` branch.
+
+Without the secrets, the workflow stops with a message that says so.
+
+## License
+
+Apache-2.0.

@@ -1,0 +1,7 @@
+# Built by the publish workflow; served from the gh-pages branch.
+/repo/
+/archive/
+/tmp/
+/srclibs/
+/index.html
+keystore.jks
