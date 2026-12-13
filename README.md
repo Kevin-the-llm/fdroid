@@ -20,8 +20,10 @@ The Publish workflow runs every six hours, on every push to `main`, and by
 hand. It:
 
 1. downloads the APKs of the newest release of `kevin-app`, `kevin-email` and
-   `kevin-texts`, and checks each against its `.sha256` file
-   (`scripts/fetch-apks.sh`);
+   `kevin-texts`, and checks each against its `.sha256` file and its SLSA
+   build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
+   repo's release workflow built it on `main`, on a GitHub-hosted runner, and
+   the shared `attest-files.yml` workflow in `kevin-the-llm/.github` signed it;
 2. builds the repo index with fdroidserver and signs it with the repo key
    (`scripts/build-repo.sh`, settings in `config.yml`, app texts in
    `metadata/`);
