@@ -16,8 +16,9 @@ Each app is the same signed APK as on its repository's Releases page.
 
 ## How it is built
 
-The Publish workflow runs every six hours, on every push to `main`, and by
-hand. It:
+The Publish workflow runs right after each app release (the app's release
+workflow starts it as the release bot, see below), every six hours, on every
+push to `main`, and by hand. It:
 
 1. downloads the APKs of the newest release of `kevin-app`, `kevin-email` and
    `kevin-texts`, and checks each against its `.sha256` file and its SLSA
@@ -51,6 +52,13 @@ Only the newest version of each app is offered.
    GitHub Pages for the `gh-pages` branch.
 
 Without the secrets, the workflow stops with a message that says so.
+
+To publish right after each app release, the app repos need the release bot:
+a GitHub App owned by the organization, with only the repository permission
+Actions: read and write, installed on `fdroid` alone. Add its client ID and a
+private key as the organization secrets `RELEASE_BOT_CLIENT_ID` and
+`RELEASE_BOT_PRIVATE_KEY`, available to `kevin-app`, `kevin-email` and
+`kevin-texts`. Without it, a release reaches F-Droid at the next six-hourly run.
 
 ## License
 

@@ -1,8 +1,8 @@
 name: Publish
 
 # Rebuilds the F-Droid repo from the newest release of each app and puts it on
-# the gh-pages branch, which GitHub Pages serves. Runs every six hours, and by
-# hand (Actions > Publish > Run workflow) right after an app release.
+# the gh-pages branch, which GitHub Pages serves. Each app's release workflow
+# starts it right after a release; it also runs every six hours and by hand.
 on:
   schedule:
     - cron: "17 */6 * * *"
