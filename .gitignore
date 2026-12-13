@@ -1,5 +1,6 @@
 # Built by the publish workflow; served from the gh-pages branch.
 /repo/
+/downloads/
 /archive/
 /tmp/
 /srclibs/
