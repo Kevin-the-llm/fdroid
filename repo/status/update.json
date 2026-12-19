@@ -1,0 +1,48 @@
+{
+  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--pretty",
+    "--delete-unknown"
+  ],
+  "disabled": [],
+  "endTimestamp": 1797682820906,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "43485a4e8c1649564ecfc04a87300041df616bc3",
+    "isDirty": false,
+    "modifiedFiles": [],
+    "untrackedFiles": []
+  },
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [
+    "io.github.kevin_the_llm.kevin",
+    "io.github.kevin_the_llm.kevinmail",
+    "io.github.kevin_the_llm.kevintexts"
+  ],
+  "noPackages": [
+    "io.github.kevin_the_llm.kevin",
+    "io.github.kevin_the_llm.kevinmail",
+    "io.github.kevin_the_llm.kevintexts"
+  ],
+  "noUpdateCheck": [
+    "io.github.kevin_the_llm.kevin",
+    "io.github.kevin_the_llm.kevinmail",
+    "io.github.kevin_the_llm.kevintexts"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1797682816677,
+    "index.make repo": 1797682818343,
+    "prepare_apps repo": 1797682818342,
+    "process_apks": 1797682816677,
+    "read_added_date_from_all_apks": 1797682818342,
+    "remove_apks": 1797682818341,
+    "scan_repo_files": 1797682818341
+  },
+  "startTimestamp": 1797682816000,
+  "subcommand": "update"
+}

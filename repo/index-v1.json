@@ -1,0 +1,302 @@
+{
+  "repo": {
+    "timestamp": 1797682818000,
+    "version": 20002,
+    "name": "Kevin",
+    "icon": "icon.png",
+    "address": "https://kevin-the-llm.github.io/fdroid/repo",
+    "description": "The Android apps for Kevin, a self-hosted household assistant: Kevin, Kevin Email and Kevin Texts. Built and signed by the kevin-the-llm GitHub organization."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "kevin-the-llm",
+      "categories": [
+        "Connectivity"
+      ],
+      "suggestedVersionCode": "7",
+      "description": "Part of Kevin, a self-hosted assistant for a household. The app talks only\nto the Kevin server that you run. See the source code for how to set one up.",
+      "issueTracker": "https://github.com/kevin-the-llm/kevin-app/issues",
+      "license": "Apache-2.0",
+      "name": "Kevin",
+      "sourceCode": "https://github.com/kevin-the-llm/kevin-app",
+      "summary": "Chat and talk with your own Kevin server",
+      "added": 1797682817000,
+      "packageName": "io.github.kevin_the_llm.kevin",
+      "lastUpdated": 1797682817000
+    },
+    {
+      "authorName": "kevin-the-llm",
+      "categories": [
+        "Connectivity"
+      ],
+      "suggestedVersionCode": "601",
+      "description": "Part of Kevin, a self-hosted assistant for a household. The app talks only\nto the Kevin server that you run. See the source code for how to set one up.",
+      "issueTracker": "https://github.com/kevin-the-llm/kevin-email/issues",
+      "license": "Apache-2.0",
+      "name": "Kevin Email",
+      "sourceCode": "https://github.com/kevin-the-llm/kevin-email",
+      "summary": "Your email, with Kevin built in",
+      "added": 1797682817000,
+      "packageName": "io.github.kevin_the_llm.kevinmail",
+      "lastUpdated": 1797682817000
+    },
+    {
+      "authorName": "kevin-the-llm",
+      "categories": [
+        "Connectivity"
+      ],
+      "suggestedVersionCode": "209",
+      "description": "Part of Kevin, a self-hosted assistant for a household. The app talks only\nto the Kevin server that you run. See the source code for how to set one up.",
+      "issueTracker": "https://github.com/kevin-the-llm/kevin-texts/issues",
+      "license": "Apache-2.0",
+      "name": "Kevin Texts",
+      "sourceCode": "https://github.com/kevin-the-llm/kevin-texts",
+      "summary": "Texting app with Kevin built in",
+      "added": 1797682818000,
+      "packageName": "io.github.kevin_the_llm.kevintexts",
+      "lastUpdated": 1797682818000
+    }
+  ],
+  "packages": {
+    "io.github.kevin_the_llm.kevin": [
+      {
+        "added": 1797682817000,
+        "apkName": "kevin-0.2.4.apk",
+        "features": [
+          "android.hardware.camera.any"
+        ],
+        "hash": "b7cf7a6f16cba5ab1a1f0fb3e0da7a82cc4f691a5cada0c83d4d5b4370929100",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "io.github.kevin_the_llm.kevin",
+        "sig": "0989433ce922f3b77c0cd8f9594fba2c",
+        "signer": "bd064f363f3015cf97588cff60d5124cf59c321885b26284335b1b59ca1e3f4f",
+        "size": 59033359,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "com.android.alarm.permission.SET_ALARM",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SHORT_SERVICE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "io.github.kevin_the_llm.kevin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "0.2.4"
+      }
+    ],
+    "io.github.kevin_the_llm.kevinmail": [
+      {
+        "added": 1797682817000,
+        "apkName": "kevin-email-0.6.1.apk",
+        "hash": "bcf2db2540a9c29596ea1fea185a6880f59269b20b68afa17150cc4c9019116a",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "io.github.kevin_the_llm.kevinmail",
+        "sig": "0989433ce922f3b77c0cd8f9594fba2c",
+        "signer": "bd064f363f3015cf97588cff60d5124cf59c321885b26284335b1b59ca1e3f4f",
+        "size": 52684956,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_REMOTE_MESSAGING",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "io.github.kevin_the_llm.kevinmail.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 601,
+        "versionName": "0.6.1"
+      }
+    ],
+    "io.github.kevin_the_llm.kevintexts": [
+      {
+        "added": 1797682818000,
+        "apkName": "kevin-texts-0.2.9.apk",
+        "hash": "8bdac6dcebabf117aaf016b31648332b09db919d4a8bcf45885219171c6a7f98",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "io.github.kevin_the_llm.kevintexts",
+        "sig": "0989433ce922f3b77c0cd8f9594fba2c",
+        "signer": "bd064f363f3015cf97588cff60d5124cf59c321885b26284335b1b59ca1e3f4f",
+        "size": 62921383,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_REMOTE_MESSAGING",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.READ_SMS",
+            null
+          ],
+          [
+            "android.permission.SEND_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_MMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_WAP_PUSH",
+            null
+          ],
+          [
+            "android.permission.READ_CELL_BROADCASTS",
+            null
+          ],
+          [
+            "android.permission.READ_PHONE_STATE",
+            null
+          ],
+          [
+            "android.permission.READ_PHONE_NUMBERS",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.READ_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "io.github.kevin_the_llm.kevintexts.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ]
+        ],
+        "versionCode": 209,
+        "versionName": "0.2.9"
+      }
+    ]
+  }
+}
