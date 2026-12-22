@@ -47,6 +47,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: scripts/fetch-apks.sh
 
+      - name: Add each version's "What's new" text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/write-changelogs.py
+
       - name: Build the signed repo
         env:
           FDROID_KEYSTORE_BASE64: ${{ secrets.FDROID_KEYSTORE_BASE64 }}
