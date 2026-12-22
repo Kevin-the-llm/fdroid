@@ -25,10 +25,12 @@ push to `main`, and by hand. It:
    build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
    repo's release workflow built it on `main`, on a GitHub-hosted runner, and
    the shared `attest-files.yml` workflow in `kevin-the-llm/.github` signed it;
-2. builds the repo index with fdroidserver and signs it with the repo key
+2. takes each version's section from the app's `CHANGELOG.md` as its "What's
+   new" text (`scripts/write-changelogs.py`);
+3. builds the repo index with fdroidserver and signs it with the repo key
    (`scripts/build-repo.sh`, settings in `config.yml`, app texts in
    `metadata/`);
-3. replaces the `gh-pages` branch with the result (`scripts/push-pages.sh`).
+4. replaces the `gh-pages` branch with the result (`scripts/push-pages.sh`).
 
 Only the newest version of each app is offered.
 
