@@ -6,7 +6,12 @@
 #   GH_TOKEN=... scripts/fetch-apks.sh
 set -euo pipefail
 
-source_repositories=(kevin-the-llm/kevin-app kevin-the-llm/kevin-email kevin-the-llm/kevin-texts)
+source_repositories=(
+  kevin-the-llm/kevin-app
+  kevin-the-llm/kevin-calendar
+  kevin-the-llm/kevin-email
+  kevin-the-llm/kevin-texts
+)
 signer_workflow="kevin-the-llm/.github/.github/workflows/attest-files.yml"
 
 # Downloads one repo's newest release into its own folder, so each APK is

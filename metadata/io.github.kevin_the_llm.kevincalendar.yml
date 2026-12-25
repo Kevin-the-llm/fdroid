@@ -1,0 +1,11 @@
+Categories:
+  - Time
+License: Apache-2.0
+AuthorName: kevin-the-llm
+SourceCode: https://github.com/kevin-the-llm/kevin-calendar
+IssueTracker: https://github.com/kevin-the-llm/kevin-calendar/issues
+Name: Kevin Calendar
+Summary: Your calendar, with Kevin built in
+Description: |-
+  Part of Kevin, a self-hosted assistant for a household. The app talks only
+  to the Kevin server that you run. See the source code for how to set one up.

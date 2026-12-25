@@ -1,8 +1,9 @@
 # Kevin F-Droid repo
 
 An [F-Droid](https://f-droid.org/) repository with the Android apps of
-[Kevin](https://github.com/kevin-the-llm): Kevin, Kevin Email and Kevin Texts.
-F-Droid then installs and updates them like any other app.
+[Kevin](https://github.com/kevin-the-llm): Kevin, Kevin Calendar,
+Kevin Email and Kevin Texts. F-Droid then installs and updates them like any
+other app.
 
 ## Add it to F-Droid
 
@@ -20,9 +21,9 @@ The Publish workflow runs right after each app release (the app's release
 workflow starts it as the release bot, see below), every six hours, on every
 push to `main`, and by hand. It:
 
-1. downloads the APKs of the newest release of `kevin-app`, `kevin-email` and
-   `kevin-texts`, and checks each against its `.sha256` file and its SLSA
-   build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
+1. downloads the APKs of the newest release of `kevin-app`, `kevin-calendar`,
+   `kevin-email` and `kevin-texts`, and checks each against its `.sha256` file
+   and its SLSA build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
    repo's release workflow built it on `main`, on a GitHub-hosted runner, and
    the shared `attest-files.yml` workflow in `kevin-the-llm/.github` signed it;
 2. takes each version's section from the app's `CHANGELOG.md` as its "What's
@@ -59,8 +60,9 @@ To publish right after each app release, the app repos need the release bot:
 a GitHub App owned by the organization, with only the repository permission
 Actions: read and write, installed on `fdroid` alone. Add its client ID and a
 private key as the organization secrets `RELEASE_BOT_CLIENT_ID` and
-`RELEASE_BOT_PRIVATE_KEY`, available to `kevin-app`, `kevin-email` and
-`kevin-texts`. Without it, a release reaches F-Droid at the next six-hourly run.
+`RELEASE_BOT_PRIVATE_KEY`, available to `kevin-app`,
+`kevin-calendar`, `kevin-email` and `kevin-texts`. Without it, a release reaches
+F-Droid at the next six-hourly run.
 
 ## License
 
