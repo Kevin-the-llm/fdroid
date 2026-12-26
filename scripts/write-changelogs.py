@@ -93,21 +93,33 @@ def write_changelog(metadata_directory, package, version_code, text):
     (changelog_directory / f"{version_code}.txt").write_text(text)
 
 
+def set_current_version(metadata_file, version_code, version_name):
+    """Makes this the version F-Droid suggests, unless a newer one is set."""
+    metadata = yaml.safe_load(metadata_file.read_text())
+    if version_code <= metadata.get("CurrentVersionCode", 0):
+        return
+    metadata["CurrentVersion"] = version_name
+    metadata["CurrentVersionCode"] = version_code
+    save_metadata(metadata_file, metadata)
+
+
 def add_build_entry(metadata_file, version_code, version_name):
     """Lists the version in the app's metadata file.
 
     Without a Builds entry, fdroidserver leaves the text out of the index.
     """
     metadata = yaml.safe_load(metadata_file.read_text())
-    metadata["CurrentVersion"] = version_name
-    metadata["CurrentVersionCode"] = version_code
-    metadata["Builds"] = [
-        {
-            "versionName": version_name,
-            "versionCode": version_code,
-            "commit": f"v{version_name}",
-        }
-    ]
+    build_entry = {
+        "versionName": version_name,
+        "versionCode": version_code,
+        "commit": f"v{version_name}",
+    }
+    metadata.setdefault("Builds", []).append(build_entry)
+    save_metadata(metadata_file, metadata)
+
+
+def save_metadata(metadata_file, metadata):
+    """Writes the app's metadata file, keeping the order of its fields."""
     metadata_file.write_text(yaml.safe_dump(metadata, sort_keys=False, allow_unicode=True))
 
 
@@ -117,6 +129,9 @@ def process_apk(apk_file, metadata_directory):
     metadata_file = metadata_directory / f"{package}.yml"
     metadata = yaml.safe_load(metadata_file.read_text())
     source_repository = repository_from_url(metadata["SourceCode"])
+
+    # Before the text: a new version without one must still be the suggested one.
+    set_current_version(metadata_file, version_code, version_name)
 
     # A missing text must not keep a new version, maybe a fix, from the store.
     try:
