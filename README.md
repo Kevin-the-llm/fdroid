@@ -25,7 +25,9 @@ push to `main`, and by hand. It:
    `kevin-email` and `kevin-texts`, and checks each against its `.sha256` file
    and its SLSA build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
    repo's release workflow built it on `main`, on a GitHub-hosted runner, and
-   the shared `attest-files.yml` workflow in `kevin-the-llm/.github` signed it;
+   the shared `attest-files.yml` workflow in `kevin-the-llm/.github` signed it.
+   All APKs must also be signed with the same key, because the Kevin apps share
+   a login only with each other;
 2. takes each version's section from the app's `CHANGELOG.md` as its "What's
    new" text (`scripts/write-changelogs.py`);
 3. builds the repo index with fdroidserver and signs it with the repo key
