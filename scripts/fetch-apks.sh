@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # fetch-apks.sh -- downloads the APKs of the newest release of each app repo
 # into repo/. Each APK must match the .sha256 file published beside it and
-# have SLSA build provenance from its own repo's release on main.
+# have SLSA build provenance from its own repo's release on main. All of them
+# must be signed with the same key.
 #
 #   GH_TOKEN=... scripts/fetch-apks.sh
 set -euo pipefail
@@ -13,6 +14,10 @@ source_repositories=(
   kevin-the-llm/kevin-texts
 )
 signer_workflow="kevin-the-llm/.github/.github/workflows/attest-files.yml"
+
+# The Kevin apps share a login only with apps signed with the same key. An app
+# with another key would also not install over the version people have.
+app_certificate_sha256="bd064f363f3015cf97588cff60d5124cf59c321885b26284335b1b59ca1e3f4f"
 
 # Downloads one repo's newest release into its own folder, so each APK is
 # checked against the repo it came from. Returns 1 when there is no APK yet.
@@ -51,6 +56,21 @@ check_provenance() {
   echo "Provenance OK: $(basename "$apk_file") from $source_repository"
 }
 
+# Stops the run unless the APK is signed with the key of the Kevin apps.
+check_signing_key() {
+  local apk_file="$1"
+  local digest_lines
+  digest_lines=$(apksigner verify --print-certs "$apk_file" | grep "certificate SHA-256 digest: ")
+  local digest_line
+  while read -r digest_line; do
+    if [ "${digest_line##* }" != "$app_certificate_sha256" ]; then
+      echo "::error::$(basename "$apk_file") is signed with another key: ${digest_line##* }"
+      return 1
+    fi
+  done <<< "$digest_lines"
+  echo "Signing key OK: $(basename "$apk_file")"
+}
+
 # Downloads and checks one repo's APKs, then moves them into repo/.
 fetch_one_repository() {
   local source_repository="$1"
@@ -65,6 +85,7 @@ fetch_one_repository() {
   for apk_file in "$download_directory"/*.apk; do
     [ -e "$apk_file" ] || continue
     check_provenance "$apk_file" "$source_repository"
+    check_signing_key "$apk_file"
     mv "$apk_file" repo/
   done
 }
