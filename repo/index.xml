@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Kevin" pubkey="308204df308202c7a003020102020847b6a6662c877fcb300d06092a864886f70d01010c0500301d311b3019060355040313124b6576696e20462d44726f6964207265706f3020170d3236313230373031303035305a180f32303534303432343031303035305a301d311b3019060355040313124b6576696e20462d44726f6964207265706f30820222300d06092a864886f70d01010105000382020f003082020a0282020100aec8dfd3a65877ca402c6d77b235fa1e316220e9ef068e8d457bc51280225ae3b9519045e9236db664ff778e825b3497c332ada4a46d76b35aafe2227fd6bce982030aa5b07bff8e0ea2d797a1201ef46b36012cfd30f3af02d334c574f196eb48274657ec413ed35908b3db57b3ab4eeeaa687318ad0e6e124467adc75c3c853c98a5c5402d77ee6a902b1ed2ecfe16863463e33247a06bc89db30a31beeaf7f9deeb1b20405cfd75467cb4c13d3c9404356830d691224c8ddd0b1def2749aa3071b471b45ee3d1f8a12debdc5f3c618739acedd69d49d03a091c27479df21eda18d28d9ca1d5fda13a86a45a5c91d9e3b3b0320a5f8c800108b925fa293a2e5c3a8d04e35acd9343610dbb90b2239d48d406ea95f04f2685ba7a399011b99b4d7132713822ce78c624b70c6d70243ff68bdbaa5ae34cea03bdf779b705be8d51a18795ceb2c68f1724ef0cf6e691889f9583574d5f7c2216bee2565b9f6c9d03b54e2bf57d44f631981882ec4000f337c5d8d6d9a5aa6f2d7167fd14b3d81f08b36a00b0089e107abc4468cfc3ca3d2a8f0192d3cace1123fd85fabf696db224717cfdc2ce37bbf383256c663f454afdafac424fd779633040734cbfe3f896392337e406094940d48b7791f2a456858995d9133538aaf35abd4cb32b2c9a0c436d021b3e358d54283ea5b11ceb90c7ea04763b34cca589eaade52402f064690203010001a321301f301d0603551d0e041604143d62ae8aa557e5bf2fb1196867bb51facb589ff6300d06092a864886f70d01010c0500038202010060307796059ad2b35e550aff8e4dd9197ece93c502d3925209195270e0760d818db70a1c2777a043a8aa9ae19d27b13e310b11bf2a14afba24ffa99c511820a5791b6ffce871f0ad98a185d3681caacd33fd551736cb4b1c7c982cefcbc281aa4be009816eb199b88ff328313087d0574275ecfc46c5b2f89f53bc91e10edd4c2cf9cb24615ff78e7580f669b33637ac934a1deca7594e592814a955167eed727c42a6bee0da5680635a1097d333a5c4258d6fa4e5c7ed38f90fec10ca0bfa60b9641933b4518d3f83fdd50db19e3efa16da77d3341f8ca694b61aef1614f7765215f5d32c906cedfc208dedf3784c66dbab40de21681efb0798378ae03bb7300ed244653020e27524e3ec2c0da3c62d4d7ee252d934eac31c0badef3a7fa283e9e61283e168ae5a480f2d67fc4239bc80e5246482d2559127e5a2f26e979fca98ea87580bbc3b23c559f33d0c17f6b8e8c8b162e8e029631ac296f01d0a4317369061c1f59447336951f29bfdbe17ca4a2a97f150432f4b9ac279abfa5ffc0a971d24a54dacbb9873187484026ec36dce64f59c99e638647f5b2330d9587202c582ac34d03690d60de5ce5bce2234e7b9b1eca3e7ef2e7c4e0064fbd65a7673144f5a628d871f0a7c482bdf408a384e273edd10290c05cddd54f09a68a6ef774107185cd0e5bc553623395251d8f6cf9f1c6557d1417b2c705dd663b69466ca" timestamp="1798322266" url="https://kevin-the-llm.github.io/fdroid/repo" version="20002">
+		<description>The Android apps for Kevin, a self-hosted household assistant: Kevin, Kevin Calendar, Kevin Email and Kevin Texts. Built and signed by the kevin-the-llm GitHub organization.</description>
+	</repo>
+	<application id="io.github.kevin_the_llm.kevin">
+		<id>io.github.kevin_the_llm.kevin</id>
+		<added>2026-12-26</added>
+		<lastupdated>2026-12-26</lastupdated>
+		<name>Kevin</name>
+		<summary>Chat and talk with your own Kevin server</summary>
+		<desc>Part of Kevin, a self-hosted assistant for a household. The app talks only
+to the Kevin server that you run. See the source code for how to set one up.</desc>
+		<license>Apache-2.0</license>
+		<categories>Connectivity</categories>
+		<category>Connectivity</category>
+		<web></web>
+		<source>https://github.com/kevin-the-llm/kevin-app</source>
+		<tracker>https://github.com/kevin-the-llm/kevin-app/issues</tracker>
+		<author>kevin-the-llm</author>
+		<marketversion>0.10.0</marketversion>
+		<marketvercode>19</marketvercode>
+		<package>
+			<version>0.10.0</version>
+			<versioncode>19</versioncode>
+			<apkname>kevin-0.10.0.apk</apkname>
+			<hash type="sha256">930bedc8e016aadc5db802c429fc6c8489bf881b8f11065f220fcd55bec1f056</hash>
+			<size>73750663</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SHORT_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,SCHEDULE_EXACT_ALARM,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.alarm.permission.SET_ALARM,io.github.kevin_the_llm.kevin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+			<features>android.hardware.camera.any</features>
+		</package>
+		<package>
+			<version>0.9.0</version>
+			<versioncode>18</versioncode>
+			<apkname>kevin-0.9.0.apk</apkname>
+			<hash type="sha256">0cfacfd386e55b2cb77b3edca6c5ce214ecd0e5724b148d69dedba86419d12c7</hash>
+			<size>73586823</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SHORT_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,SCHEDULE_EXACT_ALARM,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.alarm.permission.SET_ALARM,io.github.kevin_the_llm.kevin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+			<features>android.hardware.camera.any</features>
+		</package>
+	</application>
+	<application id="io.github.kevin_the_llm.kevincalendar">
+		<id>io.github.kevin_the_llm.kevincalendar</id>
+		<added>2026-12-26</added>
+		<lastupdated>2026-12-26</lastupdated>
+		<name>Kevin Calendar</name>
+		<summary>Your calendar, with Kevin built in</summary>
+		<desc>Part of Kevin, a self-hosted assistant for a household. The app talks only
+to the Kevin server that you run. See the source code for how to set one up.</desc>
+		<license>Apache-2.0</license>
+		<categories>Time</categories>
+		<category>Time</category>
+		<web></web>
+		<source>https://github.com/kevin-the-llm/kevin-calendar</source>
+		<tracker>https://github.com/kevin-the-llm/kevin-calendar/issues</tracker>
+		<author>kevin-the-llm</author>
+		<marketversion>0.24.0</marketversion>
+		<marketvercode>2400</marketvercode>
+		<package>
+			<version>0.24.0</version>
+			<versioncode>2400</versioncode>
+			<apkname>kevin-calendar-0.24.0.apk</apkname>
+			<hash type="sha256">1bf337275312a97e0ed84b2a1fa5991ad84063f40ac9a306b1f3f5dee835914c</hash>
+			<size>56121708</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>ACCESS_NETWORK_STATE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,io.github.kevin_the_llm.kevincalendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.SCHEDULE_EXACT_ALARM"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+		<package>
+			<version>0.23.0</version>
+			<versioncode>2300</versioncode>
+			<apkname>kevin-calendar-0.23.0.apk</apkname>
+			<hash type="sha256">f5373f4e1cf6b43a43923d624a76c88849daea059b33fa1c63b9d55565e09ee0</hash>
+			<size>56121708</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>ACCESS_NETWORK_STATE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,io.github.kevin_the_llm.kevincalendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.SCHEDULE_EXACT_ALARM"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="io.github.kevin_the_llm.kevinmail">
+		<id>io.github.kevin_the_llm.kevinmail</id>
+		<added>2026-12-26</added>
+		<lastupdated>2026-12-26</lastupdated>
+		<name>Kevin Email</name>
+		<summary>Your email, with Kevin built in</summary>
+		<desc>Part of Kevin, a self-hosted assistant for a household. The app talks only
+to the Kevin server that you run. See the source code for how to set one up.</desc>
+		<license>Apache-2.0</license>
+		<categories>Connectivity</categories>
+		<category>Connectivity</category>
+		<web></web>
+		<source>https://github.com/kevin-the-llm/kevin-email</source>
+		<tracker>https://github.com/kevin-the-llm/kevin-email/issues</tracker>
+		<author>kevin-the-llm</author>
+		<marketversion>0.14.3</marketversion>
+		<marketvercode>1403</marketvercode>
+		<package>
+			<version>0.14.3</version>
+			<versioncode>1403</versioncode>
+			<apkname>kevin-email-0.14.3.apk</apkname>
+			<hash type="sha256">29af72d49cf7d4168bb40516fdaa6701b613ee7a448dc0e0d28ead14e4a3883b</hash>
+			<size>53508851</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,io.github.kevin_the_llm.kevinmail.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+		<package>
+			<version>0.14.2</version>
+			<versioncode>1402</versioncode>
+			<apkname>kevin-email-0.14.2.apk</apkname>
+			<hash type="sha256">529d70a5cc977132cc1ac42ac1635a82c470f6046442b7316d3ac47713cf6a14</hash>
+			<size>53508851</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,io.github.kevin_the_llm.kevinmail.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="io.github.kevin_the_llm.kevintexts">
+		<id>io.github.kevin_the_llm.kevintexts</id>
+		<added>2026-12-26</added>
+		<lastupdated>2026-12-26</lastupdated>
+		<name>Kevin Texts</name>
+		<summary>Texting app with Kevin built in</summary>
+		<desc>Part of Kevin, a self-hosted assistant for a household. The app talks only
+to the Kevin server that you run. See the source code for how to set one up.</desc>
+		<license>Apache-2.0</license>
+		<categories>Connectivity</categories>
+		<category>Connectivity</category>
+		<web></web>
+		<source>https://github.com/kevin-the-llm/kevin-texts</source>
+		<tracker>https://github.com/kevin-the-llm/kevin-texts/issues</tracker>
+		<author>kevin-the-llm</author>
+		<marketversion>0.8.1</marketversion>
+		<marketvercode>801</marketvercode>
+		<package>
+			<version>0.8.1</version>
+			<versioncode>801</versioncode>
+			<apkname>kevin-texts-0.8.1.apk</apkname>
+			<hash type="sha256">62cbd0f74461a799727278b4b7c0129baf34affdbc56fe6f581ffc3811718d96</hash>
+			<size>63298215</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_REMOTE_MESSAGING,INTERNET,POST_NOTIFICATIONS,READ_CELL_BROADCASTS,READ_CONTACTS,READ_PHONE_NUMBERS,READ_PHONE_STATE,READ_SMS,RECEIVE_BOOT_COMPLETED,RECEIVE_MMS,RECEIVE_SMS,RECEIVE_WAP_PUSH,SEND_SMS,USE_BIOMETRIC,WAKE_LOCK,io.github.kevin_the_llm.kevintexts.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+		<package>
+			<version>0.8.0</version>
+			<versioncode>800</versioncode>
+			<apkname>kevin-texts-0.8.0.apk</apkname>
+			<hash type="sha256">938517919ee202723abca4fc417f59fe0f45db06af44ce6ed78e79193120053f</hash>
+			<size>63298215</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-26</added>
+			<sig>0989433ce922f3b77c0cd8f9594fba2c</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_REMOTE_MESSAGING,INTERNET,POST_NOTIFICATIONS,READ_CELL_BROADCASTS,READ_CONTACTS,READ_PHONE_NUMBERS,READ_PHONE_STATE,READ_SMS,RECEIVE_BOOT_COMPLETED,RECEIVE_MMS,RECEIVE_SMS,RECEIVE_WAP_PUSH,SEND_SMS,USE_BIOMETRIC,WAKE_LOCK,io.github.kevin_the_llm.kevintexts.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>

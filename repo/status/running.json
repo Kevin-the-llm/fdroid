@@ -1,0 +1,55 @@
+{
+  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--pretty",
+    "--delete-unknown"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798322270027,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "0e85603c09c68f33ad3550899c7c039a065d7942",
+    "isDirty": true,
+    "modifiedFiles": [
+      "metadata/io.github.kevin_the_llm.kevin.yml",
+      "metadata/io.github.kevin_the_llm.kevincalendar.yml",
+      "metadata/io.github.kevin_the_llm.kevinmail.yml",
+      "metadata/io.github.kevin_the_llm.kevintexts.yml"
+    ],
+    "untrackedFiles": [
+      "metadata/io.github.kevin_the_llm.kevin/en-US/changelogs/18.txt",
+      "metadata/io.github.kevin_the_llm.kevin/en-US/changelogs/19.txt",
+      "metadata/io.github.kevin_the_llm.kevincalendar/en-US/changelogs/2300.txt",
+      "metadata/io.github.kevin_the_llm.kevincalendar/en-US/changelogs/2400.txt",
+      "metadata/io.github.kevin_the_llm.kevinmail/en-US/changelogs/1402.txt",
+      "metadata/io.github.kevin_the_llm.kevinmail/en-US/changelogs/1403.txt",
+      "metadata/io.github.kevin_the_llm.kevintexts/en-US/changelogs/800.txt",
+      "metadata/io.github.kevin_the_llm.kevintexts/en-US/changelogs/801.txt"
+    ]
+  },
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [],
+  "noPackages": [],
+  "noUpdateCheck": [
+    "io.github.kevin_the_llm.kevin",
+    "io.github.kevin_the_llm.kevincalendar",
+    "io.github.kevin_the_llm.kevinmail",
+    "io.github.kevin_the_llm.kevintexts"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1798322261995,
+    "index.make repo": 1798322266768,
+    "prepare_apps repo": 1798322266766,
+    "process_apks": 1798322261995,
+    "read_added_date_from_all_apks": 1798322266766,
+    "remove_apks": 1798322266765,
+    "scan_repo_files": 1798322266765
+  },
+  "startTimestamp": 1798322261000,
+  "subcommand": "update"
+}
