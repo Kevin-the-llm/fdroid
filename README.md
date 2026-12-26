@@ -21,7 +21,7 @@ The Publish workflow runs right after each app release (the app's release
 workflow starts it as the release bot, see below), every six hours, on every
 push to `main`, and by hand. It:
 
-1. downloads the APKs of the newest release of `kevin-app`, `kevin-calendar`,
+1. downloads the APKs of the two newest releases of `kevin-app`, `kevin-calendar`,
    `kevin-email` and `kevin-texts`, and checks each against its `.sha256` file
    and its SLSA build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
    repo's release workflow built it on `main`, on a GitHub-hosted runner, and
@@ -35,7 +35,8 @@ push to `main`, and by hand. It:
    `metadata/`);
 4. replaces the `gh-pages` branch with the result (`scripts/push-pages.sh`).
 
-Only the newest version of each app is offered.
+The newest version of each app is offered. The one before it stays downloadable,
+because a phone that has not refreshed yet still asks for it.
 
 ## Setup (once, by an owner of the organization)
 
