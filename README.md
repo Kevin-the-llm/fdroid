@@ -2,8 +2,8 @@
 
 An [F-Droid](https://f-droid.org/) repository with the Android apps of
 [Kevin](https://github.com/kevin-the-llm): Kevin, Kevin Calendar,
-Kevin Email and Kevin Texts. F-Droid then installs and updates them like any
-other app.
+Kevin Email, Kevin Tasks and Kevin Texts. F-Droid then installs and updates them
+like any other app.
 
 ## Add it to F-Droid
 
@@ -22,9 +22,9 @@ workflow starts it as the release bot, see below), every six hours, on every
 push to `main`, and by hand. It:
 
 1. downloads the APKs of the two newest releases of `kevin-app`, `kevin-calendar`,
-   `kevin-email` and `kevin-texts`, and checks each against its `.sha256` file
-   and its SLSA build provenance (`scripts/fetch-apks.sh`). An APK passes only when its
-   repo's release workflow built it on `main`, on a GitHub-hosted runner, and
+   `kevin-email`, `kevin-tasks` and `kevin-texts`, and checks each against its
+   `.sha256` file and its SLSA build provenance (`scripts/fetch-apks.sh`). An APK
+   passes only when its repo's release workflow built it on `main`, on a GitHub-hosted runner, and
    the shared `attest-files.yml` workflow in `kevin-the-llm/.github` signed it.
    All APKs must also be signed with the same key, because the Kevin apps share
    a login only with each other;
@@ -52,7 +52,7 @@ because a phone that has not refreshed yet still asks for it.
 2. Add four repository secrets: `FDROID_KEYSTORE_BASE64` (the output of
    `base64 -w0 fdroid-repo.jks`), `FDROID_KEYSTORE_PASSWORD`,
    `FDROID_KEY_ALIAS` (`kevin-fdroid`) and `FDROID_KEY_PASSWORD`.
-3. Make this repository and the three app repositories public (the workflow
+3. Make this repository and the app repositories public (the workflow
    reads their releases without a token of its own), run the Publish
    workflow once, then turn on
    GitHub Pages for the `gh-pages` branch.
@@ -64,8 +64,8 @@ a GitHub App owned by the organization, with only the repository permission
 Actions: read and write, installed on `fdroid` alone. Add its client ID and a
 private key as the organization secrets `RELEASE_BOT_CLIENT_ID` and
 `RELEASE_BOT_PRIVATE_KEY`, available to `kevin-app`,
-`kevin-calendar`, `kevin-email` and `kevin-texts`. Without it, a release reaches
-F-Droid at the next six-hourly run.
+`kevin-calendar`, `kevin-email`, `kevin-tasks` and `kevin-texts`. Without it, a
+release reaches F-Droid at the next six-hourly run.
 
 ## License
 

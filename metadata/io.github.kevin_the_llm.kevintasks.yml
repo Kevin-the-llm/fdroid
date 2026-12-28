@@ -1,0 +1,11 @@
+Categories:
+  - Time
+License: Apache-2.0
+AuthorName: kevin-the-llm
+SourceCode: https://github.com/kevin-the-llm/kevin-tasks
+IssueTracker: https://github.com/kevin-the-llm/kevin-tasks/issues
+Name: Kevin Tasks
+Summary: To-dos, repeating tasks and reminders
+Description: |-
+  Part of Kevin, a self-hosted assistant for a household. The app talks only
+  to the Kevin server that you run. See the source code for how to set one up.
