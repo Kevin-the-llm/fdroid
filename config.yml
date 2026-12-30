@@ -4,8 +4,8 @@ repo_url: https://kevin-the-llm.github.io/fdroid/repo
 repo_name: Kevin
 repo_description: >-
   The Android apps for Kevin, a self-hosted household assistant:
-  Kevin, Kevin Calendar, Kevin Email, Kevin Tasks and Kevin Texts. Built and
-  signed by the kevin-the-llm GitHub organization.
+  Kevin, Kevin Calendar, Kevin Email, Kevin Maps, Kevin Tasks and Kevin Texts.
+  Built and signed by the kevin-the-llm GitHub organization.
 archive_older: 0
 keystore: keystore.jks
 repo_keyalias: {env: FDROID_KEY_ALIAS}
