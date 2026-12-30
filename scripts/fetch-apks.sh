@@ -11,6 +11,7 @@ source_repositories=(
   kevin-the-llm/kevin-app
   kevin-the-llm/kevin-calendar
   kevin-the-llm/kevin-email
+  kevin-the-llm/kevin-maps
   kevin-the-llm/kevin-tasks
   kevin-the-llm/kevin-texts
 )
