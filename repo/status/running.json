@@ -1,0 +1,63 @@
+{
+  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--pretty",
+    "--delete-unknown"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798914635939,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "98c5f0745221672e1f7343160aef2fe18723fb2a",
+    "isDirty": true,
+    "modifiedFiles": [
+      "metadata/io.github.kevin_the_llm.kevin.yml",
+      "metadata/io.github.kevin_the_llm.kevincalendar.yml",
+      "metadata/io.github.kevin_the_llm.kevinmail.yml",
+      "metadata/io.github.kevin_the_llm.kevinmaps.yml",
+      "metadata/io.github.kevin_the_llm.kevintasks.yml",
+      "metadata/io.github.kevin_the_llm.kevintexts.yml"
+    ],
+    "untrackedFiles": [
+      "metadata/io.github.kevin_the_llm.kevin/en-US/changelogs/36.txt",
+      "metadata/io.github.kevin_the_llm.kevin/en-US/changelogs/37.txt",
+      "metadata/io.github.kevin_the_llm.kevincalendar/en-US/changelogs/3600.txt",
+      "metadata/io.github.kevin_the_llm.kevincalendar/en-US/changelogs/3700.txt",
+      "metadata/io.github.kevin_the_llm.kevinmail/en-US/changelogs/2700.txt",
+      "metadata/io.github.kevin_the_llm.kevinmail/en-US/changelogs/2800.txt",
+      "metadata/io.github.kevin_the_llm.kevinmaps/en-US/changelogs/3901.txt",
+      "metadata/io.github.kevin_the_llm.kevinmaps/en-US/changelogs/3902.txt",
+      "metadata/io.github.kevin_the_llm.kevintasks/en-US/changelogs/1700.txt",
+      "metadata/io.github.kevin_the_llm.kevintasks/en-US/changelogs/1800.txt",
+      "metadata/io.github.kevin_the_llm.kevintexts/en-US/changelogs/1500.txt",
+      "metadata/io.github.kevin_the_llm.kevintexts/en-US/changelogs/1600.txt"
+    ]
+  },
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [],
+  "noPackages": [],
+  "noUpdateCheck": [
+    "io.github.kevin_the_llm.kevin",
+    "io.github.kevin_the_llm.kevincalendar",
+    "io.github.kevin_the_llm.kevinmail",
+    "io.github.kevin_the_llm.kevinmaps",
+    "io.github.kevin_the_llm.kevintasks",
+    "io.github.kevin_the_llm.kevintexts"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1798914628132,
+    "index.make repo": 1798914633704,
+    "prepare_apps repo": 1798914633703,
+    "process_apks": 1798914628133,
+    "read_added_date_from_all_apks": 1798914633702,
+    "remove_apks": 1798914633702,
+    "scan_repo_files": 1798914633701
+  },
+  "startTimestamp": 1798914627000,
+  "subcommand": "update"
+}
